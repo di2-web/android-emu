@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Android Emulator PoC</title>
+    <style>
+      body { font-family: sans-serif; background: #1a1a1a; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+      #drop-zone { width: 400px; height: 200px; border: 3px dashed #4caf50; border-radius: 10px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background 0.3s; }
+      #drop-zone.dragover { background: rgba(76, 175, 80, 0.2); }
+      #output { margin-top: 20px; width: 400px; padding: 15px; background: #2a2a2a; border-radius: 5px; font-family: monospace; white-space: pre-wrap; word-break: break-all; color: #a9ffaf; }
+    </style>
+  </head>
+  <body>
+    <h1>Android Emulator (WASM Core PoC)</h1>
+    <div id="drop-zone">ここに .dex または .apk をドロップ</div>
+    <div id="output">ログがここに表示されます...</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
